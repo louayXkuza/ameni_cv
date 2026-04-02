@@ -1,0 +1,192 @@
+/* 1. Global Setup */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%; /* 1rem = 10px */
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #586783;
+    padding: 2rem;
+}
+
+/* 2. Toolbar & Controls (New) */
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1000px;
+    background: white;
+    padding: 1.5rem 2.5rem;
+    border-radius: 12px;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.translate-box {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #323b4c;
+}
+
+.download-container {
+    margin: 0; /* Updated for toolbar alignment */
+}
+
+.btn-image-pro {
+    background-color: #10b981; 
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-image-pro:hover {
+    background-color: #059669;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(16, 185, 129, 0.4);
+}
+
+/* 3. Resume Container */
+.resume {
+    width: 100%;
+    max-width: 1000px;
+    margin-bottom: 5rem;
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+    background-color: #fff;
+}
+
+.resume .left-side {
+    padding: 4rem 3rem;
+    background-color: #323b4c;
+    color: white;
+}
+
+.resume .right-side {
+    padding: 4rem 5rem;
+    background-color: #fff;
+}
+
+/* 4. Headings */
+.heading-primary-white,
+.heading-primary-black {
+    font-size: 2.2rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 2rem;
+    position: relative;
+    text-transform: uppercase;
+    display: block;
+    width: 100%;
+}
+
+.heading-primary-white { 
+    color: #fff; 
+    border-bottom: 2px solid rgba(255,255,255,0.1);
+    padding-bottom: 1rem;
+}
+
+.heading-primary-black { 
+    color: #323b4c; 
+    border-bottom: 3px solid #10b981;
+    display: inline-block;
+    width: auto;
+    padding-bottom: 5px;
+}
+
+/* 5. Expertise Categories (Updated for full skill list) */
+.skill-category {
+    font-size: 1.5rem;
+    color: #10b981;
+    font-weight: 800;
+    margin: 2.5rem 0 1.2rem;
+    text-transform: uppercase;
+}
+
+.skill-name {
+    color: #fff;
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+    padding: 6px 12px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 4px;
+    border-left: 3px solid #10b981;
+}
+
+/* 6. Profile Section */
+.profile .profile-img {
+    width: 17rem;
+    height: 17rem;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid rgba(255,255,255,0.1);
+    margin: 0 auto 2rem;
+}
+
+.profile .profile-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile .name { font-size: 2.4rem; color: #fff; font-weight: 800; margin-bottom: 5px; }
+.profile .title { font-size: 1.4rem; color: #10b981; font-weight: 600; }
+
+/* 7. Timeline / XP Box */
+.xp-box {
+    position: relative;
+    padding-left: 2.5rem;
+    border-left: 2px solid #f1f5f9;
+    margin-bottom: 3rem;
+}
+
+.xp-box::after {
+    content: '';
+    position: absolute;
+    left: -7px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    background: #10b981;
+    border-radius: 50%;
+}
+
+.xp-year { font-size: 1.3rem; font-weight: 800; color: #10b981; margin-bottom: 5px; }
+.xp-company { font-size: 1.8rem; font-weight: 700; color: #323b4c; }
+.xp-position { font-size: 1.5rem; color: #64748b; font-weight: 600; font-style: italic; margin-bottom: 1rem; }
+.discription { font-size: 1.4rem; color: #475569; line-height: 1.7; padding: 0; }
+
+/* 8. Progress Bars (Languages) */
+.lang-box { margin-bottom: 1.8rem; }
+.percent { background: rgba(255,255,255,0.1); height: 6px; width: 100%; display: block; border-radius: 10px; overflow: hidden; margin-top: 8px; }
+.percent div { background: #10b981; height: 100%; }
+
+/* 9. Responsive */
+@media screen and (max-width: 900px) {
+    .resume { grid-template-columns: 1fr; }
+    .toolbar { flex-direction: column; gap: 1.5rem; text-align: center; }
+}
